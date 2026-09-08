@@ -1,0 +1,274 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="LqOswcOE2_z-Jdt-3Ciy">
+    <mxGraphModel dx="2923" dy="1809" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-3" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="人工上料" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-5" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-2" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="物料盘到上料回转倍速链位" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-11" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-12" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-16" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-4" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="视觉：回传拍照完成和拍照OK/NG" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-6" edge="1" parent="1" style="endArrow=classic;dashed=1;html=1;rounded=0;endFill=1;entryX=0.015;entryY=0.669;entryDx=0;entryDy=0;entryPerimeter=0;" target="gySZ2vk_Szug-mAEgPqb-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="440" y="280" as="sourcePoint" />
+            <mxPoint x="520" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="NG：没料或者放歪&lt;div&gt;上位机显示&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="发送拍照请求给相机" vertex="1">
+          <mxGeometry height="50" width="86" x="384" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-14" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="gySZ2vk_Szug-mAEgPqb-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720.03" y="300.03" />
+              <mxPoint x="720.03" y="70.03" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-10" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="物料盘回退至人工上料" vertex="1">
+          <mxGeometry height="60" width="120" x="490" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="NG" vertex="1">
+          <mxGeometry height="30" width="60" x="430" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-19" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-15" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="倍速链1号工位有料检测" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="OK" vertex="1">
+          <mxGeometry height="30" width="60" x="360" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-21" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-18" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="1号位顶升" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-27" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-26" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-31" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-30" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-20" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="治具搬运三轴模组抓取治具到无损检测模组" vertex="1">
+          <mxGeometry height="60" width="130" x="315" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="有" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="顶升到位" vertex="1">
+          <mxGeometry height="30" width="60" x="384" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-29" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-26" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="三轴模组放完无损之后到位安全位" vertex="1">
+          <mxGeometry height="80" width="170" x="295" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-40" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-39" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-28" parent="1" style="whiteSpace=wrap;html=1;" value="启动无损检测工序" vertex="1">
+          <mxGeometry height="30" width="120" x="320" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-33" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-30" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;rounded=1;" value="治具提升高度超过150MM后&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="130" x="550" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-35" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-34" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-32" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="1号位顶升下降" vertex="1">
+          <mxGeometry height="60" width="120" x="765" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-34" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="流转到2号位并顶升" vertex="1">
+          <mxGeometry height="60" width="120" x="765" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="下降到位" vertex="1">
+          <mxGeometry height="30" width="60" x="820" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-42" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-41" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-39" parent="1" style="whiteSpace=wrap;html=1;" value="无损结束，治具抓取至风干工艺" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-45" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-41" parent="1" style="whiteSpace=wrap;html=1;" value="放置风干工位后回到安全位" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-43" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.006;entryY=0.426;entryDx=0;entryDy=0;entryPerimeter=0;" target="gySZ2vk_Szug-mAEgPqb-15">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220.03" y="950.03" />
+              <mxPoint x="220.03" y="405.57" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-47" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-44" parent="1" style="whiteSpace=wrap;html=1;" value="等待风干完成" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-48" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="gySZ2vk_Szug-mAEgPqb-39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="1370" />
+              <mxPoint x="250" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-50" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-49" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-46" parent="1" style="whiteSpace=wrap;html=1;" value="风干位治具移动至2号位" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-52" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-51" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-49" parent="1" style="whiteSpace=wrap;html=1;" value="2号位治具到位&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;三轴离开&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-57" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-56" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-51" parent="1" style="whiteSpace=wrap;html=1;" value="2号位顶升下降" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="1480" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="传感器感应无治具" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="2号位未顶升" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-60" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-59" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-56" parent="1" style="whiteSpace=wrap;html=1;" value="流转至下料位上层" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="下料位在上层" vertex="1">
+          <mxGeometry height="30" width="60" x="380" y="1565" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-63" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-62" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-59" parent="1" style="whiteSpace=wrap;html=1;" value="到位后，发送允许机器人作业" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-65" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-64" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-62" parent="1" style="whiteSpace=wrap;html=1;" value="等待机器人发作业完成" vertex="1">
+          <mxGeometry height="60" width="120" x="320" y="1870" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-67" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-64" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-66" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-64" parent="1" style="whiteSpace=wrap;html=1;" value="下料位到下层到位" vertex="1">
+          <mxGeometry height="60" width="120" x="520" y="1870" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-69" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-68" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-66" parent="1" style="whiteSpace=wrap;html=1;" value="下料位倍速链反转" vertex="1">
+          <mxGeometry height="60" width="120" x="720" y="1870" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-71" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-70" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-73" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-74" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1120" y="1900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-81" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="gySZ2vk_Szug-mAEgPqb-79">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-68" parent="1" style="whiteSpace=wrap;html=1;" value="到1号等待位" vertex="1">
+          <mxGeometry height="60" width="120" x="920" y="1870" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-70" parent="1" style="whiteSpace=wrap;html=1;" value="下料位到上层" vertex="1">
+          <mxGeometry height="60" width="120" x="1030" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-76" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-75" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-74" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="下层1号等待有料" vertex="1">
+          <mxGeometry height="80" width="80" x="1080" y="1860" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-77" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-75" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="gySZ2vk_Szug-mAEgPqb-68">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1280.06" y="2030.06" />
+              <mxPoint x="980.06" y="2030.06" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-75" parent="1" style="whiteSpace=wrap;html=1;" value="到2号等待位" vertex="1">
+          <mxGeometry height="60" width="120" x="1220" y="1870" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1号等待位无料" vertex="1">
+          <mxGeometry height="30" width="60" x="1090" y="2000" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-84" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-83" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-79" parent="1" style="whiteSpace=wrap;html=1;" value="上料位到下层" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-82" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="上料位无料，人工位无料" vertex="1">
+          <mxGeometry height="30" width="60" x="887" y="1750" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-86" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="gySZ2vk_Szug-mAEgPqb-85" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-83" parent="1" style="whiteSpace=wrap;html=1;" value="下层物料到位，动作到上层" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="1520" as="geometry" />
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-87" edge="1" parent="1" source="gySZ2vk_Szug-mAEgPqb-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="gySZ2vk_Szug-mAEgPqb-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060.06" y="1410.06" />
+              <mxPoint x="1060.06" y="69.94" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gySZ2vk_Szug-mAEgPqb-85" parent="1" style="whiteSpace=wrap;html=1;" value="上层到位，电机反转到人工上料位" vertex="1">
+          <mxGeometry height="60" width="120" x="827" y="1380" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
